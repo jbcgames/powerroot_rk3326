@@ -1,0 +1,30 @@
+{
+  "version": 3,
+  "name": "powerroot3.zip",
+  "items": [
+    "Power Root 3-0.sh",
+    "powerroot3"
+  ],
+  "items_opt": [],
+  "attr": {
+    "title": "Power Root 3-0",
+    "porter": [
+      "RK3326 Port"
+    ],
+    "desc": "Native C++20/SDL2/GLES2 port of 2D Fighter Maker 2nd (Power Root 3-0) for RK3326 handhelds.",
+    "desc_md": null,
+    "inst": "Copy the original game data files (.kgt, .player, .stage, BGM) into ports/powerroot3/data/.",
+    "inst_md": null,
+    "genres": [
+      "fighting"
+    ],
+    "image": null,
+    "rtr": false,
+    "exp": false,
+    "runtime": null,
+    "reqs": [],
+    "arch": [
+      "aarch64"
+    ]
+  }
+}

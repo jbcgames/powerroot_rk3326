@@ -1,0 +1,41 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 24,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "host-x64",
+      "displayName": "Host x64 (WSL/Linux Release)",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/host-x64",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+        "FM2K_TARGET_RK3326": "OFF"
+      }
+    },
+    {
+      "name": "rk3326-aarch64",
+      "displayName": "RK3326 AArch64 Cross-Compile",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/rk3326-aarch64",
+      "toolchainFile": "${sourceDir}/cmake/rk3326-toolchain.cmake",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "FM2K_TARGET_RK3326": "ON"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "host-x64",
+      "configurePreset": "host-x64"
+    },
+    {
+      "name": "rk3326-aarch64",
+      "configurePreset": "rk3326-aarch64"
+    }
+  ]
+}
